@@ -12,3 +12,9 @@ CREATE TABLE IF NOT EXISTS `daniel_ad`.`wipo` (
   PRIMARY KEY (`n_pud`))
 
 
+
+
+
+
+
+
